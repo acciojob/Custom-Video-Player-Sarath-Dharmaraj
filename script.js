@@ -8,6 +8,7 @@ const ranges = player.querySelectorAll('.player__slider');
 
 // Initialize progress bar at 0%
 progressBar.style.flexBasis = '0%';
+progressBar.style.width = '0%';
 
 function togglePlay() {
   if (video.paused) {
@@ -33,6 +34,7 @@ function handleProgress() {
   if (!video.duration) return;
   const percent = (video.currentTime / video.duration) * 100;
   progressBar.style.flexBasis = `${percent}%`;
+  progressBar.style.width = `${percent}%`;
 }
 
 function scrub(e) {
